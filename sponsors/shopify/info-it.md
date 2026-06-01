@@ -1,0 +1,1 @@
+Shopify è una potente piattaforma di e-commerce che consente alle aziende di creare, gestire e far crescere i loro negozi online. Con Shopify, gli utenti possono costruire e personalizzare i propri negozi online con facilità, offrendo un'esperienza di acquisto senza soluzione di continuità per i clienti.

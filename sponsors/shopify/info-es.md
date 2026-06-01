@@ -1,0 +1,1 @@
+Shopify es una potente plataforma de comercio electrónico que permite a las empresas crear, gestionar y hacer crecer sus tiendas en línea. Con Shopify, los usuarios pueden construir y personalizar sus tiendas en línea con facilidad, ofreciendo una experiencia de compra fluida para los clientes.

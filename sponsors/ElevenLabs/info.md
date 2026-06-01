@@ -1,0 +1,2 @@
+ElevenLabs is a speech-to-text API that enables developers to build voice-enabled applications. With its advanced natural language processing capabilities, ElevenLabs empowers businesses to create personalized and engaging voice experiences for their users. Whether it's for virtual assistants, customer service interactions, or personalized content delivery, ElevenLabs provides the tools to bring voice technology to life.
+

@@ -1,0 +1,3 @@
+Wer wir sind? Wir glauben, dass in jedem Menschen ein Experte steckt. In jedem Team gibt es Anlaufstellen, die herausgefunden haben, wie man jeden Prozess am besten umsetzt. Dieses Wissen treibt jedes Unternehmen an, wird aber selten geteilt, da dies schmerzlich manuell und zeitaufwendig ist. Prozesse im Kopf zu behalten, ist eines der größten Probleme, mit denen Teams heute konfrontiert sind, aber wir haben es alle einfach akzeptiert, weil wir nie eine andere Wahl hatten. Wir haben Scribe entwickelt, um das zu ändern. Wir sind auf einer Mission, das Know-how der Welt zu entfesseln und zu verbessern. 
+
+Schließe dich uns an.
